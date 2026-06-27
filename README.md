@@ -70,7 +70,10 @@ Jendela pop-up visual untuk menampilkan rincian riwayat menang, kalah, seri, dan
 Tampilan pop-up tabel klasemen yang memetakan daftar susunan 5 pemain terbaik ke dalam komponen `JTable`.
 
 ## Screenshots
-Add screenshots here.
+![alt text](game-window.png)
+![alt text](login-window.png)
+![alt text](main-menu.png)
+![alt text](top-scorers-window.png)
 
 ## Video Link
-YouTube: [link]
+YouTube: https://youtu.be/PcFX9Y_EAPk
