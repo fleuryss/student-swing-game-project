@@ -21,6 +21,14 @@ Game ini termasuk login, statistik, dan top 5 skor oleh user.
 ## Database
 Database menggunakan MySQL
 
+## How To Create Database
+1. Pastikan *service* MySQL telah aktif (berjalan pada port 3308 untuk saya).
+2. Buka MySQL Workbench
+3. Eksekusi atau impor file `schema.sql` yang berada di dalam folder `database/` proyek ini.
+4. Script tersebut akan otomatis membuat database `game_project`, tabel `players`, beserta 5 akun uji coba default sebagai berikut:
+   * **Username:** `student1` hingga `student5`
+   * **Password:** `12345` (untuk semua akun default)
+
 ## How to Run
 1. Buat database.
 2. Impor schema.sql.
